@@ -15,6 +15,9 @@ export class ArchipelagoPlayerGame {
     @PrimaryGeneratedColumn()
     id: number;
 
+    @Column()
+    season: number;
+
     @ManyToOne((_) => ArchipelagoPlayer, (player) => player.games, {
         createForeignKeyConstraints: false,
     })

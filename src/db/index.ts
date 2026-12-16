@@ -16,7 +16,7 @@ export const DB = new DataSource({
     username: process.env.DB_USERNAME,
     password: process.env.DB_PASSWORD,
     database: process.env.DB_DATABASE,
-    synchronize: true,
+    synchronize: false,
     logging: false,
     // logger: new TypeORMWinstonLogger(),
     entities: [

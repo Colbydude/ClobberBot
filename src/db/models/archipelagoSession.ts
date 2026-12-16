@@ -18,6 +18,9 @@ export class ArchipelagoSession {
     id: string;
 
     @Column()
+    season: number;
+
+    @Column()
     discord_guild_id: string;
 
     @ManyToOne((_) => ArchipelagoPlayer, { createForeignKeyConstraints: false })

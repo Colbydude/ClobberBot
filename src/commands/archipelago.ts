@@ -77,7 +77,10 @@ export default class ArchipelagoStart extends ClobBotCommand {
                         client = await connect(guild.id, channel, server, slot);
                     } catch (error) {
                         logger.error(error);
-                        await ctx.sendFollowUp({ content: `💥 | ${error}`, ephemeral: true });
+                        await ctx.sendFollowUp({
+                            content: `💥 | ${error}`,
+                            ephemeral: true,
+                        });
                         return;
                     }
 
@@ -120,7 +123,10 @@ export default class ArchipelagoStart extends ClobBotCommand {
                         });
                     } catch (error) {
                         logger.error(error);
-                        await ctx.sendFollowUp({ content: `💥 | ${error}`, ephemeral: true });
+                        await ctx.sendFollowUp({
+                            content: `💥 | ${error}`,
+                            ephemeral: true,
+                        });
                         return;
                     }
 

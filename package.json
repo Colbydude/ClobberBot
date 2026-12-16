@@ -1,48 +1,48 @@
 {
     "$schema": "https://www.schemastore.org/package.json",
     "private": true,
-    "main": "main.js",
-    "scripts": {
-        "build": "tsc",
-        "lint": "eslint .",
-        "start": "npm run build && node --env-file=.env dist/main.js",
-        "test": "vitest"
-    },
-    "repository": "git@github.com:Colbydude/ClobberBot.git",
-    "author": "Colby Terry",
-    "license": "MIT",
+    "homepage": "https://github.com/Colbydude/ClobberBot/issues",
     "bugs": {
         "url": "https://github.com/Colbydude/ClobberBot/issues"
     },
-    "homepage": "https://github.com/Colbydude/ClobberBot/issues",
+    "license": "MIT",
+    "author": "Colby Terry",
+    "repository": "git@github.com:Colbydude/ClobberBot.git",
+    "main": "main.js",
+    "scripts": {
+        "build": "vp build",
+        "dev": "vp dev",
+        "check": "vp check && npm run typecheck",
+        "check:fix": "vp check --fix",
+        "start": "npm run build && node --env-file=.env dist/main.js",
+        "test": "vitest",
+        "typecheck": "tsc --noEmit --incremental false"
+    },
     "dependencies": {
-        "archipelago.js": "^2.0.4",
-        "bufferutil": "^4.1.0",
-        "discord.js": "^14.25.1",
+        "archipelago.js": "^2.1.0",
+        "bufferutil": "^4.2.0",
+        "discord.js": "^14.28.1",
         "embed-table": "^4.2.3",
-        "mysql2": "^3.20.0",
+        "mysql2": "^3.27.0",
         "reflect-metadata": "^0.2.2",
-        "slash-create": "^6.8.1",
-        "typeorm": "^0.3.28",
+        "slash-create": "^7.2.0",
+        "typeorm": "^1.1.4",
         "winston": "^3.19.0"
     },
     "devDependencies": {
-        "@eslint/js": "^9.19.0",
-        "@faker-js/faker": "^10.4.0",
-        "@jorgebodega/typeorm-factory": "^2.1.0",
-        "@stylistic/eslint-plugin": "^5.10.0",
+        "@faker-js/faker": "^10.6.0",
+        "@jorgebodega/typeorm-factory": "^4.0.0",
         "@types/node": "^22.13.5",
-        "@types/sinon": "^21.0.0",
-        "@vitest/coverage-v8": "4.1.2",
-        "eslint": "^9.17.0",
-        "eslint-config-prettier": "^10.0.1",
-        "eslint-import-resolver-typescript": "^4.4.4",
-        "eslint-plugin-import": "^2.32.0",
+        "@types/sinon": "^22.0.2",
+        "@vitest/coverage-v8": "5.1.2",
         "mock-typeorm": "^1.0.4",
-        "prettier": "^3.4.2",
-        "sinon": "^21.0.3",
-        "typescript": "^5.7.2",
-        "typescript-eslint": "^8.23.0",
-        "vitest": "^4.1.2"
+        "sinon": "^22.1.0",
+        "typescript": "^7.0.2",
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+        "vite-plus": "1.8.0",
+        "vitest": "^5.1.2"
+    },
+    "overrides": {
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
     }
 }

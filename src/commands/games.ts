@@ -21,7 +21,7 @@ export default class GamesCommand extends ClobBotCommand {
 
             if (games.size === 0) {
                 return void ctx.sendFollowUp(
-                    '😢 | There are no games to subscribe to. Add one using `/addgame <game>`.'
+                    '😢 | There are no games to subscribe to. Add one using `/addgame <game>`.',
                 );
             }
 

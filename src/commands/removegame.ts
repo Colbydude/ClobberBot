@@ -32,7 +32,7 @@ export default class RemoveGameCommand extends ClobBotCommand {
 
             if (!role) {
                 return void ctx.sendFollowUp(
-                    `❗️ | The game \`${gameName}\` does not exist. You can add it using \`/addgame ${gameName}\`.`
+                    `❗️ | The game \`${gameName}\` does not exist. You can add it using \`/addgame ${gameName}\`.`,
                 );
             }
 

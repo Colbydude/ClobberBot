@@ -33,7 +33,7 @@ export default class UnsubscribeCommand extends ClobBotCommand {
 
             if (!role) {
                 return void ctx.sendFollowUp(
-                    `❗️ | The game \`${gameName}\` does not exist. You can add it using \`/addgame <game>\`, or check existing games using \`/games\`.`
+                    `❗️ | The game \`${gameName}\` does not exist. You can add it using \`/addgame <game>\`, or check existing games using \`/games\`.`,
                 );
             }
 
