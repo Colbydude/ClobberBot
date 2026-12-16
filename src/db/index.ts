@@ -1,5 +1,6 @@
 import { DataSource } from 'typeorm';
 
+import { ArchipelagoGame } from './models/archipelagoGame';
 import { ArchipelagoPlayer } from './models/archipelagoPlayer';
 import { ArchipelagoSession } from './models/archipelagoSession';
 import { ArchipelagoPlayerGame } from './models/archipelagoPlayerGame';
@@ -20,6 +21,7 @@ export const DB = new DataSource({
     logging: false,
     // logger: new TypeORMWinstonLogger(),
     entities: [
+        ArchipelagoGame,
         ArchipelagoPlayer,
         ArchipelagoPlayerGame,
         ArchipelagoSession,

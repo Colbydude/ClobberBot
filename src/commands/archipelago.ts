@@ -135,7 +135,7 @@ export default class ArchipelagoStart extends ClobBotCommand {
                         embeds: [
                             {
                                 title: 'Archipelago Session Created',
-                                description: `Seed: \`${session.seed}\`\nJoin to get _Archipelapoints_:tm:.`,
+                                description: `Seed: \`${session.seed}\`\nJoin to get ~~Archipelapoints~~ _Bing Bong Points_:tm:.`,
                                 thumbnail: {
                                     url: 'https://avatars.githubusercontent.com/u/76268402?s=200&v=4',
                                 },

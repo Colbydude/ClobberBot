@@ -27,13 +27,9 @@ export class ArchipelagoPlayer {
     @UpdateDateColumn()
     updated_at: Date;
 
-    @OneToMany((_) => ArchipelagoPlayerGame, (playerGame) => playerGame.player, {
-        createForeignKeyConstraints: false,
-    })
+    @OneToMany((_) => ArchipelagoPlayerGame, (playerGame) => playerGame.player)
     games: ArchipelagoPlayerGame[];
 
-    @OneToMany((_) => ArchipelagoSessionPlayer, (sessionPlayer) => sessionPlayer.player, {
-        createForeignKeyConstraints: false,
-    })
+    @OneToMany((_) => ArchipelagoSessionPlayer, (sessionPlayer) => sessionPlayer.player)
     sessions: ArchipelagoSessionPlayer[];
 }

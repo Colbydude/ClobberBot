@@ -23,7 +23,7 @@ export class ArchipelagoSession {
     @Column()
     discord_guild_id: string;
 
-    @ManyToOne((_) => ArchipelagoPlayer, { createForeignKeyConstraints: false })
+    @ManyToOne((_) => ArchipelagoPlayer)
     @JoinColumn({ name: 'started_by' })
     started_by: ArchipelagoPlayer;
 
@@ -39,8 +39,6 @@ export class ArchipelagoSession {
     @Column('datetime', { nullable: true })
     finished_at: Date | null;
 
-    @OneToMany((_) => ArchipelagoSessionPlayer, (player) => player.session, {
-        createForeignKeyConstraints: false,
-    })
+    @OneToMany((_) => ArchipelagoSessionPlayer, (player) => player.session)
     players: ArchipelagoSessionPlayer[];
 }

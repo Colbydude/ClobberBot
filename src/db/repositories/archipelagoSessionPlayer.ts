@@ -19,7 +19,7 @@ export async function addSessionPlayer(
             session: { id: sessionPlayerData.session.id },
             player: { id: sessionPlayerData.player.id },
         },
-        relations: ['session', 'player', 'game'],
+        relations: { session: true, player: true, game: true },
     });
 
     if (sessionPlayer)
@@ -44,7 +44,7 @@ export async function findSessionPlayersBySlot(
             session: { id: sessionId },
             slot,
         },
-        relations: ['game', 'player'],
+        relations: { game: true, player: true },
     });
 
     if (!sessionPlayer) throw `Slot ${slot} could not be found for session ${sessionId}`;

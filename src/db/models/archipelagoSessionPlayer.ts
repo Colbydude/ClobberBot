@@ -20,21 +20,15 @@ export class ArchipelagoSessionPlayer {
     @Column()
     season: number;
 
-    @ManyToOne((_) => ArchipelagoSession, (session) => session.players, {
-        createForeignKeyConstraints: false,
-    })
+    @ManyToOne((_) => ArchipelagoSession, (session) => session.players)
     @JoinColumn({ name: 'session_id' })
     session: ArchipelagoSession;
 
-    @ManyToOne((_) => ArchipelagoPlayer, (player) => player.sessions, {
-        createForeignKeyConstraints: false,
-    })
+    @ManyToOne((_) => ArchipelagoPlayer, (player) => player.sessions)
     @JoinColumn({ name: 'player_id' })
     player: ArchipelagoPlayer;
 
-    @ManyToOne((_) => ArchipelagoPlayerGame, {
-        createForeignKeyConstraints: false,
-    })
+    @ManyToOne((_) => ArchipelagoPlayerGame)
     @JoinColumn({ name: 'game_id' })
     game: ArchipelagoPlayerGame;
 
