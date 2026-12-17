@@ -5,6 +5,7 @@ import { ArchipelagoPlayer } from './models/archipelagoPlayer';
 import { ArchipelagoSession } from './models/archipelagoSession';
 import { ArchipelagoPlayerGame } from './models/archipelagoPlayerGame';
 import { ArchipelagoSessionPlayer } from './models/archipelagoSessionPlayer';
+import { CreatedAtSubscriber } from './created-at-subscriber';
 // import { TypeORMWinstonLogger } from './winston-logger';
 import { createScopedLogger } from '../logger';
 
@@ -27,7 +28,7 @@ export const DB = new DataSource({
         ArchipelagoSession,
         ArchipelagoSessionPlayer,
     ],
-    subscribers: [],
+    subscribers: [CreatedAtSubscriber],
     migrations: [],
 });
 
