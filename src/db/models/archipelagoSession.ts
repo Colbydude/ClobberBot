@@ -23,12 +23,24 @@ export class ArchipelagoSession {
     @Column()
     discord_guild_id: string;
 
-    @ManyToOne((_) => ArchipelagoPlayer)
+    @ManyToOne(() => ArchipelagoPlayer)
     @JoinColumn({ name: 'started_by' })
     started_by: ArchipelagoPlayer;
 
     @Column()
     seed: string;
+
+    @Column()
+    server: string;
+
+    @Column()
+    host_slot: string;
+
+    @Column()
+    discord_channel_id: string;
+
+    @Column()
+    discord_join_message_id: string;
 
     @CreateDateColumn()
     created_at: Date;
@@ -39,6 +51,6 @@ export class ArchipelagoSession {
     @Column('datetime', { nullable: true })
     finished_at: Date | null;
 
-    @OneToMany((_) => ArchipelagoSessionPlayer, (player) => player.session)
+    @OneToMany(() => ArchipelagoSessionPlayer, (player) => player.session)
     players: ArchipelagoSessionPlayer[];
 }

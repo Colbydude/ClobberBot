@@ -15,6 +15,11 @@ const commandEntries = Object.fromEntries(
 
 export default defineConfig({
     plugins: lazyPlugins(() => []),
+    resolve: {
+        alias: {
+            '@': resolve(rootDir, 'src'),
+        },
+    },
     build: {
         ssr: true,
         outDir: 'dist',

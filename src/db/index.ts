@@ -1,5 +1,6 @@
 import { DataSource } from 'typeorm';
 
+import { createScopedLogger } from '@/logger';
 import { ArchipelagoGame } from './models/archipelagoGame';
 import { ArchipelagoPlayer } from './models/archipelagoPlayer';
 import { ArchipelagoSession } from './models/archipelagoSession';
@@ -7,7 +8,6 @@ import { ArchipelagoPlayerGame } from './models/archipelagoPlayerGame';
 import { ArchipelagoSessionPlayer } from './models/archipelagoSessionPlayer';
 import { CreatedAtSubscriber } from './created-at-subscriber';
 // import { TypeORMWinstonLogger } from './winston-logger';
-import { createScopedLogger } from '../logger';
 
 export const logger = createScopedLogger('DB');
 
@@ -44,5 +44,6 @@ export async function initDB(): Promise<void> {
         logger.info('Connected.');
     } catch (error) {
         logger.error(error);
+        throw error;
     }
 }
